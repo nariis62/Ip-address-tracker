@@ -1,0 +1,127 @@
+
+:root {
+  --dark: #2b2b2b;
+  --gray: #999;
+  --white: #fff;
+  --blue: #45409C;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif;
+}
+
+
+body {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+
+.top {
+  height: 40vh;
+  
+  background: url(images/pattern-bg-desktop.png) ;
+   background-size: cover;        /* şəkil ekranı doldurur */
+  background-position: center;   /* ortalayır */
+
+  text-align: center;
+}
+
+.title {
+  color: var(--white);
+}
+
+
+form {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  
+}
+
+#ip-input {
+  width:100%;
+  max-width: 500px;
+  padding: 15px;
+  border: 1px solid var(--gray);
+  border-radius: 10px 0 0 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: var(--dark);
+  color: white;
+  cursor: pointer;
+  border-radius: 0 10px 10px 0;
+}
+
+button:hover {
+  background: #444;
+}
+
+/* Info section */
+.info {
+  width: 80%;
+  margin: 20px auto;
+  padding: 60px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+
+  position: relative; 
+  z-index: 1000;
+
+   
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.box{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.field-name {
+  font-size: 18px;
+  color: var(--gray);
+  margin-bottom: 10px;
+}
+.info-field{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+
+/* Map */
+#map {
+  height: 500px;
+  z-index: 1;
+}
+
+/* Footer */
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .box {
+    width: 100%;
+  }
+
+  #ip-input {
+    width: 70%;
+  }
+}
