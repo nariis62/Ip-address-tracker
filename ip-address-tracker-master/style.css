@@ -25,8 +25,8 @@ body {
   height: 40vh;
   
   background: url(images/pattern-bg-desktop.png) ;
-   background-size: cover;        /* şəkil ekranı doldurur */
-  background-position: center;   /* ortalayır */
+   background-size: cover;       
+  background-position: center;   
 
   text-align: center;
 }
@@ -101,16 +101,16 @@ button:hover {
 }
 
 
-/* Map */
+
 #map {
   height: 500px;
   z-index: 1;
 }
 
-/* Footer */
 
 
-/* Responsive */
+
+
 @media (max-width: 600px) {
   .info {
     flex-direction: column;
