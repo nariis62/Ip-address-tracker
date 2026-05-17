@@ -66,7 +66,7 @@ function renderResults(data) {
     
     ispEl.textContent = data.org || 'Unknown';
 
-    // Xəritənin mərkəzini dəyiş
+
     if (data.latitude && data.longitude) {
         const coords = [data.latitude, data.longitude];
         map.setView(coords, 13);
