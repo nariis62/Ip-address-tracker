@@ -4,7 +4,7 @@ const cors = require('cors');
 const app = express();
 app.use(cors());
 
-// Məlumatları formatlamaq üçün funksiya
+
 const formatData = (data) => ({
     ip: data.query,
     city: data.city,
@@ -17,7 +17,7 @@ const formatData = (data) => ({
     utc_offset: ""
 });
 
-// 1. Ünvan boş olanda (Ziyarətçinin öz IP-si)
+
 app.get('/api/ip', async (req, res) => {
     try {
         const response = await fetch('http://ip-api.com/json/');
@@ -29,7 +29,7 @@ app.get('/api/ip', async (req, res) => {
     }
 });
 
-// 2. Ünvanda konkret IP olanda
+
 app.get('/api/ip/:ip', async (req, res) => {
     try {
         const response = await fetch(`http://ip-api.com/json/${req.params.ip}`);
